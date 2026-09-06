@@ -1,0 +1,6 @@
+font-size = "14"
+theme = TokyoNight Night
+cursor-style = block
+cursor-style-blink = false
+background-opacity = 0.8
+shell-integration-features = no-cursor

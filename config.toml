@@ -1,0 +1,36 @@
+theme = "tokyonight"
+
+[editor.cursor-shape]
+"insert" = "bar"
+"normal" = "block"
+"select" = "underline"
+
+[editor]
+line-number = "relative"
+mouse = true
+auto-completion = true
+auto-format = true
+end-of-line-diagnostics = "hint"
+
+[editor.inline-diagnostics]
+cursor-line = "warning"
+other-lines = "hint"
+max-wrap = 20
+
+[editor.soft-wrap]
+enable = true
+max-wrap = 20
+max-indent-retain = 40
+wrap-indicator = ""
+
+[editor.lsp]
+enable = true
+display-messages = true
+auto-signature-help = true
+goto-reference-include-declaration = true
+
+[editor.indent-guides]
+render = true
+character = "|" # Some characters that work well: "▏", "┆", "┊", "⸽"
+skip-levels = 0
+
