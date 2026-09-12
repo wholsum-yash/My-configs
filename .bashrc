@@ -40,8 +40,6 @@ export PATH="$(npm prefix --global)/bin:$PATH"
 # export SYSTEMD_PAGER=
 
 # adding pokeget path to bashrc
-export PATH="$HOME/.local/bin:$PATH"
-[ -t 1 ] && ~/.local/bin/pokemon.sh
-
+alias fastfetch='pokeget random --hide-name | command fastfetch --logo-type file-raw --logo -'   
 unset rc
 export PATH="$(brew --prefix lldb)/bin:$PATH"
