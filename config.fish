@@ -17,10 +17,8 @@ if status is-interactive
     fish_add_path $HOME/.cargo/bin
 
     # adding pokeget path to config.fish
-    set -gx PATH $HOME/.local/bin $PATH
-
-    function fish_greeting
-        bash ~/.local/bin/pokemon.sh
+    function fastfetch
+        pokeget random --hide-name | command fastfetch --logo-type file-raw --logo -
     end
 
 end
