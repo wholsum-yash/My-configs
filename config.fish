@@ -16,6 +16,13 @@ if status is-interactive
     # --- cargo / rust PATH ---
     fish_add_path $HOME/.cargo/bin
 
+    # adding pokeget path to config.fish
+    set -gx PATH $HOME/.local/bin $PATH
+
+    function fish_greeting
+        bash ~/.local/bin/pokemon.sh
+    end
+
 end
 
 # Hermes Agent — ensure ~/.local/bin is on PATH
