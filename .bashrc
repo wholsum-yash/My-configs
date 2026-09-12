@@ -39,13 +39,9 @@ export PATH="$(npm prefix --global)/bin:$PATH"
 # Uncomment the following line if you don't like systemctl's auto-paging feature:
 # export SYSTEMD_PAGER=
 
-# User specific aliases and functions
-if [ -d ~/.bashrc.d ]; then
-    for rc in ~/.bashrc.d/*; do
-        if [ -f "$rc" ]; then
-            . "$rc"
-        fi
-    done
-fi
+# adding pokeget path to bashrc
+export PATH="$HOME/.local/bin:$PATH"
+[ -t 1 ] && ~/.local/bin/pokemon.sh
+
 unset rc
 export PATH="$(brew --prefix lldb)/bin:$PATH"
