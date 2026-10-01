@@ -11,6 +11,9 @@ if ! [[ "$PATH" =~ "$HOME/.local/bin:$HOME/bin:" ]]; then
 fi
 export PATH
 
+# adding dstask alias
+alias t="dstask"
+
 # --- fzf ---
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
 # or: source <(fzf --bash)
