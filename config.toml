@@ -37,3 +37,11 @@ render = true
 character = "|" # Some characters that work well: "▏", "┆", "┊", "⸽"
 skip-levels = 0
 
+[editor.statusline]
+left = ["mode", "spinner", "version-control", "file-name"]
+right = ["diagnostics", "workspace-diagnostics", "position", "position-percentage", "file-type"]
+
+[editor.statusline.mode]
+normal = "NORMAL"
+insert = "INSERT"
+select = "SELECT"
