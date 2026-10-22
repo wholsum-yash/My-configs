@@ -11,6 +11,9 @@ mouse = true
 auto-completion = true
 auto-format = true
 end-of-line-diagnostics = "hint"
+cursorline = true
+true-color = true
+color-modes = true
 
 [editor.inline-diagnostics]
 cursor-line = "warning"
@@ -26,11 +29,11 @@ wrap-indicator = ""
 [editor.lsp]
 enable = true
 display-messages = true
-auto-signature-help = true
 display-color-swatches = true
+auto-signature-help = true
 display-signature-help-docs = true
 goto-reference-include-declaration = true
-snippets = true
+snippets= true
 
 [editor.indent-guides]
 render = true
