@@ -47,9 +47,6 @@ deleted = "✘${count}"
 [git_state]
 format = '\([$state( $progress_current/$progress_total)]($style)\) '
 
-[os]
-disabled = false
-
 [sudo]
 disabled = false
 
