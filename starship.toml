@@ -20,6 +20,9 @@ read_only = " "
 min_time = 2000
 format = 'took [$duration]($style) '
 
+[line_break]
+distabled = true
+
 [time]
 disabled = false
 use_12hr = false
