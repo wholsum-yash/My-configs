@@ -16,8 +16,8 @@ true-color = true
 color-modes = true
 
 [editor.inline-diagnostics]
-cursor-line = "warning"
-other-lines = "hint"
+cursor-line = "error"
+other-lines = "disable"
 max-wrap = 20
 
 [editor.soft-wrap]
