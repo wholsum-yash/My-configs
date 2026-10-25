@@ -4,3 +4,5 @@ cursor-style = block
 cursor-style-blink = false
 background-opacity = 0.85
 shell-integration-features = no-cursor
+cursor-color = cell-foreground
+cursor-invert-fg-bg = true
