@@ -28,3 +28,4 @@ alias t dstask
 
 # Hermes Agent — ensure ~/.local/bin is on PATH
 fish_add_path "$HOME/.local/bin"
+starship init fish | source
