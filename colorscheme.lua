@@ -1,13 +1,14 @@
 -- Path of this file: ~/.config/nvim/lua/plugins/colorscheme.lua
--- for gruvbox do : ellisonleao/gruvbox.nvim and gruvbox
+-- for gruvbox : ellisonleao/gruvbox.nvim and gruvbox
+-- for onedark : navarasu/onedark.nvim and onedark 
 return {
   {
-    "navarasu/onedark.nvim",
+    "ellisonleao/gruvbox.nvim",
     lazy = false,
     priority = 1000,
     config = function()
-      require("onedark").setup({ style = "dark" })
-      require("onedark").load()
+      require("gruvbox").setup({ style = "dark" })
+      require("gruvbox").load()
       
     end,
   },
