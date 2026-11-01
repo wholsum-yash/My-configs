@@ -23,9 +23,13 @@ if status is-interactive
 
 end
 
-# adding dstask alias
-alias t dstask
-
 # Hermes Agent — ensure ~/.local/bin is on PATH
 fish_add_path "$HOME/.local/bin"
+
 starship init fish | source
+
+# pi
+fish_add_path "home/linuxbrew/.linuxbrew/bin"
+
+# adding w3m browser for TUI-Browsing
+set -gx BROWSER w3m
