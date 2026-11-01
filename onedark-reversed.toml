@@ -1,4 +1,5 @@
 inherits = "onedark"
 
 "ui.cursor" = { modifiers = ["reversed"] }
-"ui.cursor.primary" = { modifiers = ["reversed"] }   
+"ui.cursor.primary" = { modifiers = ["reversed"] }
+"ui.cursor.match" = { bg = "#60646e" }   
