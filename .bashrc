@@ -11,9 +11,6 @@ if ! [[ "$PATH" =~ "$HOME/.local/bin:$HOME/bin:" ]]; then
 fi
 export PATH
 
-# adding dstask alias
-alias t="dstask"
-
 # --- fzf ---
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
 # or: source <(fzf --bash)
@@ -46,3 +43,6 @@ export PATH="$(npm prefix --global)/bin:$PATH"
 alias fastfetch='pokeget random --hide-name | command fastfetch --logo-type file-raw --logo -'   
 unset rc
 export PATH="$(brew --prefix lldb)/bin:$PATH"
+
+# adding w3m browser for TUI-search
+export BROWSER = w3m
