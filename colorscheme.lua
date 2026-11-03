@@ -1,6 +1,6 @@
 -- Path of this file: ~/.config/nvim/lua/plugins/colorscheme.lua
 -- for gruvbox : ellisonleao/gruvbox.nvim and gruvbox
--- for onedark : navarasu/onedark.nvim and onedark 
+-- neovim : ships with tokyonight as default 
 return {
   {
     "ellisonleao/gruvbox.nvim",
