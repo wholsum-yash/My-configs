@@ -24,6 +24,9 @@ eval "$(thefuck --alias)"
 # --- cargo / rust PATH ---
 export PATH="$HOME/.cargo/bin:$PATH"
 
+# setting up docker as distrobox container manager (comment this on immutable distro)
+export DBX_CONTAINER_MANAGER=docker
+
 # Homebrew
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
