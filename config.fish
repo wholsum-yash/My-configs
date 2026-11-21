@@ -33,3 +33,6 @@ fish_add_path "home/linuxbrew/.linuxbrew/bin"
 
 # adding w3m browser for TUI-Browsing
 set -gx BROWSER w3m
+
+# setting up docker as distrobox's container image (comment this on immutable distro)
+set -Ux DBX_CONTAINER_MANAGER docker
