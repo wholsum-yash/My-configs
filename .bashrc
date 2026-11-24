@@ -27,17 +27,23 @@ export PATH="$HOME/.cargo/bin:$PATH"
 # setting up docker as distrobox container manager (comment this on immutable distro)
 export DBX_CONTAINER_MANAGER=docker
 
-# Homebrew
+# Homebrew (only for atomic distros, else comment)
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
-# LLVM tools: clangd, clang-format, etc.
+# LLVM tools: clangd, clang-format, etc. (only for atomic distros, else comment)
 export PATH="$(brew --prefix llvm)/bin:$PATH"
 
 # Go-installed tools: gopls, dlv, etc.
 export PATH="$(go env GOPATH)/bin:$PATH"
 
-# npm global executables
-export PATH="$(npm prefix --global)/bin:$PATH"
+# adding CUDA toolkit to bash PATH
+export PATH="$CUDA_HOME/bin:$PATH"
+
+# bun install -> using bun instead of npm/nodejs
+export PATH="/home/wholsum/.bun/bin:$PATH"
+
+# adding starship
+eval "$(starship init bash)"
 
 # Uncomment the following line if you don't like systemctl's auto-paging feature:
 # export SYSTEMD_PAGER=
