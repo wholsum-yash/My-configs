@@ -10,12 +10,6 @@ if status is-interactive
     # --- thefuck ---
     thefuck --alias | source
 
-    # --- cargo / rust PATH ---
-    fish_add_path $HOME/.cargo/bin
-
-    # --- cargo / rust PATH ---
-    fish_add_path $HOME/.cargo/bin
-
     # adding pokeget path to config.fish
     function fastfetch
         pokeget random --hide-name | command fastfetch --logo-type file-raw --logo -
@@ -23,12 +17,24 @@ if status is-interactive
 
 end
 
+# --- cargo / rust PATH ---
+fish_add_path $HOME/.cargo/bin
+
 # Hermes Agent — ensure ~/.local/bin is on PATH
 fish_add_path "$HOME/.local/bin"
 
+# adding bun
+fish_add_path $HOME/.bun/bin
+
+# adding go
+fish_add_path $HOME/go/bin
+
+# adding CUDA
+fish_add_path /opt/cuda/bin
+
 starship init fish | source
 
-# pi
+# pi (on atomic installed via linuxbrew, else comment)
 fish_add_path "home/linuxbrew/.linuxbrew/bin"
 
 # adding w3m browser for TUI-Browsing
