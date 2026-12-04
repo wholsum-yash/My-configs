@@ -41,10 +41,13 @@ character = "|" # Some characters that work well: "▏", "┆", "┊", "⸽"
 skip-levels = 0
 
 [editor.statusline]
-left = ["mode", "spinner", "version-control", "file-name"]
-right = ["diagnostics", "workspace-diagnostics", "position", "position-percentage", "file-type"]
+left = ["mode", "spinner", "version-control"]
+center = ["file-name"]
+right = ["diagnostics", "selections", "position", "file-encoding", "file-line-ending", "file-type"]
+separator = "│"
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+diagnostics = ["warning", "error"]
+workspace-diagnostics = ["warning", "error"]
 
-[editor.statusline.mode]
-normal = "NORMAL"
-insert = "INSERT"
-select = "SELECT"
