@@ -1,8 +1,0 @@
-font-size = "14"
-theme = TokyoNight
-# theme = Gruvbox Material Dark
-cursor-style = block
-cursor-style-blink = false
-background-opacity = 0.85
-shell-integration-features = no-cursor
-cursor-invert-fg-bg = true
