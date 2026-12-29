@@ -43,7 +43,7 @@ export DBX_CONTAINER_MANAGER=docker
 # export SYSTEMD_PAGER=
 
 # adding w3m browser for TUI-search
-export BROWSER = w3m
+export BROWSER=w3m
 
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
