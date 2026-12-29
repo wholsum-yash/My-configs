@@ -7,3 +7,4 @@
 - starship
 - bashrc
 - nvim
+- tmux
