@@ -14,13 +14,6 @@ truncate_to_repo = true
 truncation_symbol = ".../"
 read_only = " "
 
-[directory.substitutions]
-"Documents" = "󱧶"
-"Downloads" = "󰉍"
-"Desktop" = "󰚝"
-"Pictures" = "󰉏"
-"Music" = "󱍙"
-
 # ── PROMPT CHARACTER ───────────────────────────
 
 [character]
