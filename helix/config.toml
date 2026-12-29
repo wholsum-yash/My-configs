@@ -1,0 +1,53 @@
+theme = "tokyonight"
+
+[editor.cursor-shape]
+"insert" = "bar"
+"normal" = "block"
+"select" = "underline"
+
+[editor]
+line-number = "relative"
+mouse = true
+auto-completion = true
+auto-format = true
+end-of-line-diagnostics = "hint"
+cursorline = true
+true-color = true
+color-modes = true
+
+[editor.inline-diagnostics]
+cursor-line = "error"
+other-lines = "disable"
+max-wrap = 20
+
+[editor.soft-wrap]
+enable = true
+max-wrap = 20
+max-indent-retain = 40
+wrap-indicator = ""
+
+[editor.lsp]
+enable = true
+display-messages = true
+display-color-swatches = true
+auto-signature-help = true
+display-signature-help-docs = true
+goto-reference-include-declaration = true
+snippets= true
+
+[editor.indent-guides]
+render = true
+character = "|" # Some characters that work well: "▏", "┆", "┊", "⸽"
+skip-levels = 0
+
+[editor.statusline]
+left = ["mode", "spinner", "version-control"]
+center = ["file-name"]
+right = ["diagnostics", "selections", "position", "file-encoding", "file-line-ending", "file-type"]
+separator = "│"
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+diagnostics = ["warning", "error"]
+workspace-diagnostics = ["warning", "error"]
+

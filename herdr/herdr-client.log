@@ -1,0 +1,349 @@
+2026-11-22T14:38:26.320383Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=86879
+2026-11-22T14:38:26.320426Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-22T14:38:26.407909Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-22T14:44:11.391737Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=86879
+2026-11-25T05:12:38.924728Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=11327
+2026-11-25T05:12:38.924811Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-25T05:12:38.969353Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-25T12:37:54.175339Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=11327
+2026-11-26T04:13:25.389887Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2392
+2026-11-26T04:13:25.389999Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-26T04:13:25.425677Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-26T06:52:14.648364Z  INFO herdr::client: client terminal unavailable; detaching err=I/O error (os error 5)
+2026-11-26T06:52:14.649673Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2392
+2026-11-26T06:52:52.931950Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=28410
+2026-11-26T06:52:52.931984Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-26T06:52:53.098563Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-26T06:55:47.565986Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=28410
+2026-11-26T06:56:35.191038Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=31716
+2026-11-26T06:56:35.191105Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-26T06:56:35.291428Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-26T06:57:53.692353Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=31716
+2026-11-26T06:58:26.747968Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2318
+2026-11-26T06:58:26.748067Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-26T06:58:26.780547Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-26T07:00:50.766234Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2318
+2026-11-26T07:01:09.704596Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=7372
+2026-11-26T07:01:09.704637Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-26T07:01:09.856043Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-26T07:01:38.106782Z  INFO herdr::client: client terminal unavailable; detaching err=I/O error (os error 5)
+2026-11-26T07:01:38.107655Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=7372
+2026-11-26T07:02:29.883471Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2293
+2026-11-26T07:02:29.883577Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-26T07:02:29.900057Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-26T12:21:36.801529Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2293
+2026-11-27T04:33:01.880973Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=4441
+2026-11-27T04:33:01.881195Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-27T04:33:01.898069Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-27T07:40:38.630243Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=4441
+2026-11-27T09:21:53.472805Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2573
+2026-11-27T09:21:53.472993Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-27T09:21:53.486917Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-27T11:52:49.143240Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2573
+2026-11-30T04:02:17.506583Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2679
+2026-11-30T04:02:17.506787Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-30T04:02:17.570167Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-30T07:33:04.874335Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2679
+2026-11-30T09:00:55.882525Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2541
+2026-11-30T09:00:55.882698Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-11-30T09:00:55.896426Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-30T12:28:39.694892Z  INFO herdr::client: client terminal unavailable; detaching err=I/O error (os error 5)
+2026-11-30T12:28:39.695709Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2541
+2026-12-01T09:12:02.928063Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=4280
+2026-12-01T09:12:02.928221Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-01T09:12:02.961018Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-01T11:21:39.562709Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=4280
+2026-12-02T04:12:58.740724Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3433
+2026-12-02T04:12:58.740957Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T04:12:58.776699Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T07:29:26.060027Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=3433
+2026-12-02T09:17:41.167546Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3712
+2026-12-02T09:17:41.167768Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T09:17:41.188307Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T11:35:06.591649Z  INFO herdr::client: client terminal unavailable; detaching err=I/O error (os error 5)
+2026-12-02T11:35:06.592580Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=3712
+2026-12-02T11:35:10.708969Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=22494
+2026-12-02T11:35:10.709017Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T11:35:10.866063Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T11:36:39.562005Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=22494
+2026-12-02T11:40:02.829611Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=31543
+2026-12-02T11:40:02.829656Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T11:40:02.845748Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T11:43:27.003083Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=31543
+2026-12-02T11:43:38.665601Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=34386
+2026-12-02T11:43:38.665623Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T11:43:38.809999Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T11:43:59.747787Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=34386
+2026-12-02T11:45:07.890827Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=36395
+2026-12-02T11:45:07.890876Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T11:45:08.102430Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T11:51:10.603772Z  INFO herdr::client: client terminal unavailable; detaching err=I/O error (os error 5)
+2026-12-02T11:51:10.605079Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=36395
+2026-12-02T11:52:34.745471Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=40665
+2026-12-02T11:52:34.745520Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T11:52:34.808931Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T11:52:52.999412Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=40665
+2026-12-02T11:53:16.460438Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=42006
+2026-12-02T11:53:16.460483Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T11:53:16.695035Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T12:25:10.970320Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=42006
+2026-12-02T12:27:16.013685Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=49976
+2026-12-02T12:27:16.013729Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-02T12:27:16.122649Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T12:28:13.054789Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=49976
+2026-12-03T05:43:22.957539Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=11175
+2026-12-03T05:43:22.957721Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-03T05:43:22.965850Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-03T07:01:33.025213Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=11175
+2026-12-03T07:01:36.585176Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=20676
+2026-12-03T07:01:36.585208Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-03T07:01:36.812001Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-03T10:56:23.579339Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=20676
+2026-12-03T12:02:16.887972Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5404
+2026-12-03T12:02:16.888174Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-03T12:02:16.917832Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-03T12:29:20.441119Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=5404
+2026-12-04T04:17:19.090026Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3806
+2026-12-04T04:17:19.090216Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T04:17:19.148603Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T06:33:27.355409Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=3806
+2026-12-04T06:33:28.201330Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=13790
+2026-12-04T06:33:28.201370Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T06:33:28.361099Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T06:34:18.771372Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=13790
+2026-12-04T06:34:19.768368Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=16147
+2026-12-04T06:34:19.768422Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T06:34:19.774640Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T06:39:16.461035Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=16147
+2026-12-04T06:39:17.097714Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=17760
+2026-12-04T06:39:17.097736Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T06:39:17.215079Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T06:42:35.336133Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=17760
+2026-12-04T06:42:35.948412Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=19060
+2026-12-04T06:42:35.948436Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T06:42:36.090327Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T06:53:19.582110Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=19060
+2026-12-04T06:53:24.447698Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=20554
+2026-12-04T06:53:24.447743Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T06:53:24.607026Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T07:05:11.887708Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=20554
+2026-12-04T07:05:31.301629Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=27520
+2026-12-04T07:05:31.301681Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T07:05:31.497822Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T07:05:49.289359Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=27520
+2026-12-04T07:06:19.340363Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=28991
+2026-12-04T07:06:19.340428Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T07:06:19.378537Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T07:32:17.916636Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=28991
+2026-12-04T08:58:39.761158Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2586
+2026-12-04T08:58:39.761353Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T08:58:39.794658Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T09:18:11.916087Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2586
+2026-12-04T09:18:23.878573Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=24861
+2026-12-04T09:18:23.878613Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T09:18:23.986669Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T09:20:08.313059Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=24861
+2026-12-04T09:23:52.906851Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=34079
+2026-12-04T09:23:52.906902Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T09:23:52.981664Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T09:26:30.923413Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=34079
+2026-12-04T09:26:59.962022Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=37488
+2026-12-04T09:26:59.962066Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T09:27:00.083350Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T09:27:15.030215Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=37488
+2026-12-04T09:27:34.384016Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=39445
+2026-12-04T09:27:34.384064Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T09:27:34.632200Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T09:41:02.692210Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=39445
+2026-12-04T09:41:10.615256Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45298
+2026-12-04T09:41:10.615288Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T09:41:10.735338Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T09:42:17.999884Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=45298
+2026-12-04T09:42:21.045274Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=47512
+2026-12-04T09:42:21.045314Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T09:42:21.169866Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T11:30:18.481692Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=47512
+2026-12-04T11:30:51.748832Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=60143
+2026-12-04T11:30:51.748878Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-04T11:30:51.996821Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-04T12:27:45.031056Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=60143
+2026-12-12T10:01:16.970502Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=12632
+2026-12-12T10:01:16.970739Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-12T10:01:16.980459Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-12T11:54:24.033355Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=12632
+2026-12-13T09:11:13.113554Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=14228
+2026-12-13T09:11:13.113951Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-13T09:11:13.146054Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-13T10:38:37.494889Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=14228
+2026-12-13T11:22:47.598162Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=42260
+2026-12-13T11:22:47.598189Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-13T11:22:47.729961Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-13T12:28:08.878984Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=42260
+2026-12-14T02:31:25.948879Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=201958
+2026-12-14T02:31:25.949088Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-14T02:31:25.950791Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-14T03:19:19.121795Z  INFO herdr::client: client terminal unavailable; detaching err=I/O error (os error 5)
+2026-12-14T03:19:19.122777Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=201958
+2026-12-15T05:14:59.422949Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=8131
+2026-12-15T05:14:59.423175Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-15T05:14:59.445004Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-15T07:41:53.739410Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=8131
+2026-12-15T08:49:38.976295Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=40288
+2026-12-15T08:49:38.976318Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-15T08:49:38.996051Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-15T12:26:03.565963Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=40288
+2026-12-16T01:45:52.809831Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1922
+2026-12-16T01:45:52.810028Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T01:45:52.822297Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T02:50:47.631027Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1922
+2026-12-16T04:02:16.880774Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1848
+2026-12-16T04:02:16.880960Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T04:02:16.900761Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T05:33:28.978545Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=27692
+2026-12-16T05:33:28.978712Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T05:33:29.012778Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T06:11:54.783775Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=30820
+2026-12-16T06:11:54.783822Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T06:11:54.971913Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T06:12:23.846027Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=30820
+2026-12-16T07:29:34.827392Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=27692
+2026-12-16T08:57:49.794671Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1912
+2026-12-16T08:57:49.794829Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T08:57:49.804559Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T10:32:34.983319Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1912
+2026-12-16T11:14:03.583343Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=31381
+2026-12-16T11:14:03.583375Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T11:14:03.741993Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T11:17:00.427263Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=31381
+2026-12-16T11:17:27.202010Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=33204
+2026-12-16T11:17:27.202047Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T11:17:27.319834Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T11:19:29.108295Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=33204
+2026-12-16T11:21:09.544647Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2931
+2026-12-16T11:21:09.544816Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T11:21:09.547261Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T11:47:38.747206Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2931
+2026-12-16T11:49:01.400915Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=6811
+2026-12-16T11:49:01.400976Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-16T11:49:01.412770Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-16T12:27:46.107032Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=6811
+2026-12-21T05:10:50.155943Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=23689
+2026-12-21T05:10:50.156333Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-21T05:10:50.241910Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-21T05:25:01.187678Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=23689
+2026-12-21T06:20:55.599669Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=58274
+2026-12-21T06:20:55.600021Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-21T06:20:55.801692Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-21T07:53:49.605957Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=58274
+2026-12-21T07:53:56.557660Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=98399
+2026-12-21T07:53:56.557694Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-21T07:53:56.638477Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-21T10:14:53.045007Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=98399
+2026-12-21T11:19:53.916533Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=144314
+2026-12-21T11:19:53.916560Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-21T11:19:54.149462Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-21T12:02:42.864448Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=144314
+2026-12-22T04:01:16.726844Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2124
+2026-12-22T04:01:16.727339Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-22T04:01:16.805499Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-22T06:00:01.501068Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2124
+2026-12-22T06:00:51.016299Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=45783
+2026-12-22T06:00:51.016344Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-22T06:00:51.253193Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-22T06:01:23.235154Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=45783
+2026-12-22T06:01:32.513129Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=47121
+2026-12-22T06:01:32.513160Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-22T06:01:32.759421Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-22T06:02:24.077497Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=47121
+2026-12-22T06:02:37.578988Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=49395
+2026-12-22T06:02:37.579017Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-22T06:02:37.647105Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-22T06:12:10.505225Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=49395
+2026-12-22T06:12:20.402310Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=57419
+2026-12-22T06:12:20.402333Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-22T06:12:20.567740Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-22T07:29:27.898535Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=57419
+2026-12-22T07:29:31.990680Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=106985
+2026-12-22T07:29:31.990793Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-22T07:29:32.172945Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-22T07:30:47.947625Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=106985
+2026-12-23T04:05:06.415839Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2181
+2026-12-23T04:05:06.416074Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-23T04:05:06.429836Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-23T05:36:11.871678Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2181
+2026-12-23T05:36:52.511348Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=20432
+2026-12-23T05:36:52.511368Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-23T05:36:52.577516Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-23T05:40:57.977608Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=20432
+2026-12-23T06:00:10.232970Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=22793
+2026-12-23T06:00:10.232994Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-23T06:00:10.257747Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-23T07:35:35.072057Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=22793
+2026-12-23T07:35:49.796090Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=53340
+2026-12-23T07:35:49.796110Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-23T07:35:49.914440Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-23T16:20:38.665514Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=53340
+2026-12-23T18:49:32.198394Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=89095
+2026-12-23T18:49:32.198453Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-23T18:49:32.208362Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-23T18:49:35.911951Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=89095
+2026-12-23T18:57:05.013656Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=92863
+2026-12-23T18:57:05.013681Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-23T18:57:05.095870Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-23T18:57:14.226965Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=92863
+2026-12-24T04:01:44.995193Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2185
+2026-12-24T04:01:44.995401Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-24T04:01:45.010796Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-24T04:24:45.062194Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2185
+2026-12-24T04:24:47.553666Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=12281
+2026-12-24T04:24:47.553694Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-24T04:24:47.589244Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-24T07:23:14.446885Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=12281
+2026-12-26T04:13:40.699214Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=2411
+2026-12-26T04:13:40.699576Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-26T04:13:40.714950Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-26T07:30:30.949514Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=2411
+2026-12-26T15:34:18.066968Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3965
+2026-12-26T15:34:18.067268Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-26T15:34:18.117435Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-26T15:41:33.386081Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=3965
+2026-12-27T07:00:22.474475Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3471
+2026-12-27T07:00:22.474905Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-27T07:00:22.528314Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-27T07:03:58.103710Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=3471
+2026-12-27T07:21:30.312524Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=8792
+2026-12-27T07:21:30.312567Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-27T07:21:30.542986Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-27T07:22:16.591221Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=8792
+2026-12-28T04:11:18.165762Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3777
+2026-12-28T04:11:18.165984Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-28T04:11:18.194757Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-28T04:41:49.242466Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=3777
+2026-12-28T04:43:51.513500Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=24643
+2026-12-28T04:43:51.513522Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-28T04:43:51.736106Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-28T04:46:41.391500Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=24643
+2026-12-28T04:49:05.692714Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=27770
+2026-12-28T04:49:05.692759Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-28T04:49:05.742017Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-28T04:54:12.968192Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=27770
+2026-12-28T04:55:09.855356Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=31380
+2026-12-28T04:55:09.855402Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-28T04:55:09.903508Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-28T05:00:57.909803Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=31380
+2026-12-28T05:01:03.343727Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=32832
+2026-12-28T05:01:03.343757Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-28T05:01:03.483919Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-28T06:50:38.671448Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=32832
+2026-12-28T06:51:26.997115Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=53775
+2026-12-28T06:51:26.997139Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-28T06:51:27.090609Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-28T07:10:54.753550Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=53775
+2026-12-28T10:10:39.250441Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5769
+2026-12-28T10:10:39.250634Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-28T10:10:39.307595Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-28T12:10:13.854794Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=5769
+2026-12-28T16:48:15.043010Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=7472
+2026-12-28T16:48:15.043184Z  INFO herdr::client: connecting to server path=/home/wholsum/.config/herdr/herdr-client.sock
+2026-12-28T16:48:15.078383Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-28T17:15:16.285191Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=7472

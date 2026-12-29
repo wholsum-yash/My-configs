@@ -1,0 +1,255 @@
+# -------------------------
+# Language servers
+# -------------------------
+
+[language-server.clangd]
+command = "clangd"
+args = ["--background-index", "--clang-tidy"]
+
+[language-server.jdtls]
+command = "jdtls"
+
+[language-server.pyright]
+command = "pyright-langserver"
+args = ["--stdio"]
+
+[language-server.pylsp]
+command = "pylsp"
+
+[language-server.ruff]
+command = "ruff"
+args = ["server"]
+
+[language-server.gopls]
+command = "gopls"
+
+[language-server.html]
+command = "vscode-html-language-server"
+args = ["--stdio"]
+
+[language-server.css]
+command = "vscode-css-language-server"
+args = ["--stdio"]
+
+[language-server.json]
+command = "vscode-json-language-server"
+args = ["--stdio"]
+
+[language-server.typescript]
+command = "typescript-language-server"
+args = ["--stdio"]
+
+[language-server.docker-language-server]
+command = "/home/wholsum/go/bin/docker-language-server"
+
+# -------------------------
+# C
+# -------------------------
+
+[[language]]
+name = "c"
+scope = "source.c"
+injection-regex = "c"
+file-types = ["c", "h"]
+roots = ["compile_commands.json", "Makefile", "CMakeLists.txt"]
+comment-token = "//"
+language-servers = ["clangd"]
+formatter = { command = "clang-format", args = ["--assume-filename", "%{buffer_name}"] }
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+# -------------------------
+# C++
+# -------------------------
+
+[[language]]
+name = "cpp"
+scope = "source.cpp"
+injection-regex = "cpp"
+file-types = [
+    "cc", "hh",
+    "cpp", "hpp",
+    "cxx", "hxx",
+    "c++", "h++",
+    "ipp", "tpp",
+    "ixx", "txx"
+]
+roots = ["compile_commands.json", "Makefile", "CMakeLists.txt"]
+comment-token = "//"
+language-servers = ["clangd"]
+formatter = { command = "clang-format", args = ["--assume-filename", "%{buffer_name}"] }
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+# -------------------------
+# Java
+# -------------------------
+
+[[language]]
+name = "java"
+scope = "source.java"
+injection-regex = "java"
+file-types = ["java"]
+roots = ["pom.xml", "build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts", ".git"]
+language-servers = ["jdtls"]
+formatter = { command = "google-java-format", args = ["-"] }
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+# -------------------------
+# Python
+# -------------------------
+
+[[language]]
+name = "python"
+scope = "source.python"
+injection-regex = "python"
+file-types = ["py", "pyi", "py3", "pyw"]
+roots = [
+    "pyproject.toml",
+    "setup.py",
+    "setup.cfg",
+    "requirements.txt",
+    "Pipfile",
+    "poetry.lock",
+    "uv.lock",
+    ".git"
+]
+comment-token = "#"
+language-servers = ["ruff","pylsp","pyright"]
+formatter = { command = "ruff", args = ["format", "--stdin-filename", "%{buffer_name}", "-"] }
+auto-format = true
+indent = { tab-width = 4, unit = "    " }
+
+# -------------------------
+# Go
+# -------------------------
+
+[[language]]
+name = "go"
+scope = "source.go"
+injection-regex = "go"
+file-types = ["go"]
+roots = ["go.work", "go.mod", "go.sum", ".git"]
+comment-token = "//"
+language-servers = ["gopls"]
+formatter = { command = "goimports" }
+auto-format = true
+indent = { tab-width = 4, unit = "\t" }   # FIXED: removed extra 'tabs ='
+
+# -------------------------
+# HTML
+# -------------------------
+
+[[language]]
+name = "html"
+scope = "source.html"
+injection-regex = "html"
+file-types = ["html", "htm"]
+roots = ["package.json", ".git"]
+language-servers = ["html"]
+formatter = { command = "prettier", args = ["--parser", "html"] }
+auto-format = true
+indent = { tab-width = 2, unit = "  " }
+
+# -------------------------
+# CSS
+# -------------------------
+
+[[language]]
+name = "css"
+scope = "source.css"
+injection-regex = "css"
+file-types = ["css"]
+roots = ["package.json", ".git"]
+language-servers = ["css"]
+formatter = { command = "prettier", args = ["--parser", "css"] }
+auto-format = true
+indent = { tab-width = 2, unit = "  " }
+
+# -------------------------
+# JavaScript
+# -------------------------
+
+[[language]]
+name = "javascript"
+scope = "source.js"
+injection-regex = "javascript"
+file-types = ["js", "mjs", "cjs"]
+roots = ["package.json", "jsconfig.json", ".git"]
+language-servers = ["typescript"]
+formatter = { command = "prettier", args = ["--parser", "babel"] }
+auto-format = true
+indent = { tab-width = 2, unit = "  " }
+
+# -------------------------
+# TypeScript
+# -------------------------
+
+[[language]]
+name = "typescript"
+scope = "source.ts"
+injection-regex = "typescript"
+file-types = ["ts"]
+roots = ["package.json", "tsconfig.json", ".git"]
+language-servers = ["typescript"]
+formatter = { command = "prettier", args = ["--parser", "typescript"] }
+auto-format = true
+indent = { tab-width = 2, unit = "  " }
+
+# -------------------------
+# JSX
+# -------------------------
+
+[[language]]
+name = "jsx"
+scope = "source.jsx"
+injection-regex = "jsx"
+file-types = ["jsx"]
+roots = ["package.json", "jsconfig.json", ".git"]
+language-servers = ["typescript"]
+formatter = { command = "prettier", args = ["--parser", "babel"] }
+auto-format = true
+indent = { tab-width = 2, unit = "  " }
+
+# -------------------------
+# TSX
+# -------------------------
+
+[[language]]
+name = "tsx"
+scope = "source.tsx"
+injection-regex = "tsx"
+file-types = ["tsx"]
+roots = ["package.json", "tsconfig.json", ".git"]
+language-servers = ["typescript"]
+formatter = { command = "prettier", args = ["--parser", "typescript"] }
+auto-format = true
+indent = { tab-width = 2, unit = "  " }
+
+# -------------------------
+# JSON
+# -------------------------
+
+[[language]]
+name = "json"
+scope = "source.json"
+injection-regex = "json"
+file-types = ["json", "jsonc"]
+roots = ["package.json", ".git"]
+language-servers = ["json"]
+formatter = { command = "prettier", args = ["--parser", "json"] }
+auto-format = true
+indent = { tab-width = 2, unit = "  " }
+
+# -------------------------
+# DOCKER
+# -------------------------
+
+[[language]]
+name = "dockerfile"
+scope = "source.dockerfile"
+file-types = ["Dockerfile", "dockerfile"]
+roots = ["Dockerfile", ".git"]
+language-servers = ["docker-language-server"]
+indent = {tab-width = 2, unit = " "}
